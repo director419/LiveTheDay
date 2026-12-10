@@ -448,6 +448,7 @@ main>section:first-child::before{display:none}
       <img class="logo" src="assets/logo-forest.png" alt="Live The Day Holidays Pvt Ltd">
     </a>
     <nav class="nav-links">
+      <a href="#dawn-dusk">Dawn to Dusk</a>
       <a href="#services">Services</a>
       <a href="#destinations">Kerala</a>
       <a href="#art">The Art</a>
@@ -505,6 +506,178 @@ main>section:first-child::before{display:none}
     <div class="hsb-item"><b>Best assured</b><span>Rates, in writing</span></div>
   </div>
 </section>
+
+<!-- DAWN → DUSK -->
+<style>
+#dawn-dusk{position:relative;background:#0a0e1e;height:820vh;height:820svh}
+.dd-stage{position:sticky;top:0;height:100vh;height:100svh;overflow:hidden;isolation:isolate;background:#0a0e1e}
+.dd-layers{position:absolute;inset:0;z-index:1}
+.dd-scene{position:absolute;inset:0;opacity:0;will-change:opacity}
+.dd-scene img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;-webkit-user-select:none;user-select:none}
+.dd-scene .dd-dusk{opacity:0}
+.dd-wash{position:absolute;inset:0;z-index:2;mix-blend-mode:soft-light;opacity:.62;pointer-events:none;background:linear-gradient(180deg,#0b1533,#2b3a63)}
+.dd-vig{position:absolute;inset:0;z-index:3;pointer-events:none;background:
+  radial-gradient(120% 90% at 50% 40%,rgba(0,0,0,0) 30%,rgba(4,6,16,.42) 78%,rgba(4,6,16,.78) 100%),
+  linear-gradient(180deg,rgba(4,6,16,.62) 0%,rgba(0,0,0,0) 26%,rgba(0,0,0,0) 52%,rgba(4,6,16,.80) 100%)}
+.dd-ui{position:absolute;inset:0;z-index:4;pointer-events:none;display:flex;flex-direction:column;justify-content:space-between;padding:clamp(20px,4.5vw,52px)}
+.dd-top{display:flex;align-items:baseline;justify-content:space-between;gap:16px}
+.dd-kicker{font-family:var(--sans);font-weight:500;font-size:clamp(10px,1vw,11.5px);letter-spacing:.34em;text-transform:uppercase;color:#e0c288;opacity:.92}
+.dd-clock{font-family:var(--serif);font-weight:300;font-size:clamp(20px,2.4vw,30px);letter-spacing:.06em;color:#f2e7d1;font-variant-numeric:tabular-nums;opacity:.9}
+.dd-bottom{max-width:min(760px,88%)}
+.dd-title{font-family:'Marcellus',Georgia,serif;font-weight:400;font-size:clamp(36px,7vw,88px);line-height:.98;letter-spacing:-.015em;color:#fbf6ea;margin-bottom:.28em;text-shadow:0 2px 40px rgba(0,0,0,.55)}
+.dd-line{font-family:var(--serif);font-style:italic;font-weight:300;font-size:clamp(15px,1.75vw,21px);line-height:1.42;color:#f0e5d2;opacity:.9;max-width:34ch;text-shadow:0 1px 24px rgba(0,0,0,.6)}
+.dd-bar{margin-top:clamp(18px,3vw,30px);height:1px;background:rgba(242,231,209,.24);position:relative;overflow:hidden;max-width:420px}
+.dd-bar i{position:absolute;inset:0 100% 0 0;background:#e0c288;display:block}
+.dd-hint{margin-top:12px;font-family:var(--sans);font-weight:400;font-size:10.5px;letter-spacing:.26em;text-transform:uppercase;color:rgba(242,231,209,.6);transition:opacity .5s ease}
+@media (max-width:760px){
+  #dawn-dusk{height:660vh;height:660svh}
+  .dd-ui{padding:18px 20px 26px}
+  .dd-line{max-width:26ch}
+  .dd-bar{max-width:220px}
+}
+@media (prefers-reduced-motion:reduce){.dd-scene{will-change:auto}}
+</style>
+
+<section id="dawn-dusk" aria-label="Kerala and the world, dawn to dusk">
+  <div class="dd-stage">
+    <div class="dd-layers" id="ddLayers" aria-hidden="true"></div>
+    <div class="dd-wash" id="ddWash" aria-hidden="true"></div>
+    <div class="dd-vig" aria-hidden="true"></div>
+
+    <div class="dd-ui">
+      <div class="dd-top">
+        <span class="dd-kicker" id="ddChapter">Kerala</span>
+        <span class="dd-clock" id="ddClock">05:40</span>
+      </div>
+      <div class="dd-bottom">
+        <h2 class="dd-title" id="ddTitle">Munnar</h2>
+        <p class="dd-line" id="ddLine">Tea terraces, and the mist that gets there first.</p>
+        <div class="dd-bar"><i id="ddBar"></i></div>
+        <div class="dd-hint" id="ddHint">Scroll &mdash; the day turns</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+(function(){
+  var SCENES=[
+    {c:'Kerala',   t:'Munnar',     f:'munnar',    l:'Tea terraces, and the mist that gets there first.'},
+    {c:'Kerala',   t:'Alleppey',   f:'alleppey',  l:'The backwaters, empty, before the first boat moves.'},
+    {c:'Kerala',   t:'Theyyam',    f:'theyyam',   l:'A god is worn for a night, and the fire does the lighting.'},
+    {c:'Kerala',   t:'Kathakali',  f:'kathakali', l:'Green room, last lamp, green paint two hours old.'},
+    {c:'The World',t:'Santorini',  f:'santorini', l:'White walls holding the last of the light.'},
+    {c:'The World',t:'Kyoto',      f:'kyoto',     l:'Eight thousand gates, and nobody on this one.'},
+    {c:'The World',t:'The Alps',   f:'alps',      l:'The peak goes pink for eleven minutes. Then grey.'},
+    {c:'The World',t:'Dubai',      f:'dubai',     l:'A city switching itself on, dune by dune.'}
+  ];
+  var sec=document.getElementById('dawn-dusk');
+  if(!sec) return;
+  var wrap=document.getElementById('ddLayers'), wash=document.getElementById('ddWash'),
+      elT=document.getElementById('ddTitle'), elL=document.getElementById('ddLine'),
+      elC=document.getElementById('ddChapter'), elK=document.getElementById('ddClock'),
+      elB=document.getElementById('ddBar'), elH=document.getElementById('ddHint');
+  var N=SCENES.length, nodes=[], loaded={}, lastIdx=-1, ticking=false, reduce=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  for(var i=0;i<N;i++){
+    var s=SCENES[i], d=document.createElement('div');
+    d.className='dd-scene';
+    var a=document.createElement('img'), b=document.createElement('img');
+    a.alt=''; a.decoding='async'; b.alt=''; b.decoding='async';
+    b.className='dd-dusk';
+    a.dataset.src='assets/kerala-twice/'+s.f+'-dawn.jpg';
+    a.dataset.sm='assets/kerala-twice/'+s.f+'-dawn-sm.jpg';
+    b.dataset.src='assets/kerala-twice/'+s.f+'-dusk.jpg';
+    b.dataset.sm='assets/kerala-twice/'+s.f+'-dusk-sm.jpg';
+    d.appendChild(a); d.appendChild(b); wrap.appendChild(d);
+    nodes.push({el:d,dawn:a,dusk:b,shown:false});
+  }
+
+  function ensure(i){
+    if(i<0||i>=N||nodes[i].shown) return;
+    var n=nodes[i];
+    [n.dawn,n.dusk].forEach(function(im){
+      im.srcset=im.dataset.sm+' 900w, '+im.dataset.src+' 1400w';
+      im.sizes='100vw';
+      im.src=im.dataset.sm;
+    });
+    n.shown=true;
+  }
+  // load first, then sibling, then the rest quietly
+  ensure(0);
+  requestAnimationFrame(function(){ ensure(1); setTimeout(function(){ for(var i=2;i<N;i++) ensure(i); },1400); });
+
+  var SKY=[
+    [0.00,'#0a1430','#243456'],
+    [0.12,'#2e2a52','#b06a55'],
+    [0.26,'#5e8fb4','#e8c9a8'],
+    [0.42,'#79aecb','#e6dcc0'],
+    [0.58,'#c98a52','#f0c78a'],
+    [0.74,'#b4553f','#e8934f'],
+    [0.88,'#5c2f4e','#8f4a5c'],
+    [1.00,'#131a36','#372a52']
+  ];
+  function hex(h){ h=h.replace('#',''); if(h.length===3) h=h[0]+h[0]+h[1]+h[1]+h[2]+h[2]; return [parseInt(h.slice(0,2),16),parseInt(h.slice(2,4),16),parseInt(h.slice(4,6),16)]; }
+  function mix(a,b,t){ return 'rgb('+Math.round(a[0]+(b[0]-a[0])*t)+','+Math.round(a[1]+(b[1]-a[1])*t)+','+Math.round(a[2]+(b[2]-a[2])*t)+')'; }
+  function sky(t){
+    for(var i=0;i<SKY.length-1;i++){
+      if(t>=SKY[i][0]&&t<=SKY[i+1][0]){
+        var k=(t-SKY[i][0])/(SKY[i+1][0]-SKY[i][0]||1);
+        return 'linear-gradient(180deg,'+mix(hex(SKY[i][1]),hex(SKY[i+1][1]),k)+' 0%,'+mix(hex(SKY[i][2]),hex(SKY[i+1][2]),k)+' 100%)';
+      }
+    }
+    return 'linear-gradient(180deg,'+SKY[0][1]+','+SKY[0][2]+')';
+  }
+  function ss(a,b,x){ var t=Math.min(1,Math.max(0,(x-a)/(b-a||1))); return t*t*(3-2*t); }
+
+  function render(){
+    ticking=false;
+    var r=sec.getBoundingClientRect();
+    var total=sec.offsetHeight-window.innerHeight;
+    if(total<=0) total=1;
+    var p=(-r.top)/total;
+    p=Math.max(0,Math.min(1,p));
+
+    var pos=p*N, idx=Math.max(0,Math.min(N-1,Math.floor(pos+0.5))), lt=pos-idx+0.5;
+
+    var h=0.34/N;
+    for(var i=0;i<N;i++){
+      var up   = (i===0)   ? 1 : ss(i/N-h,     i/N+h,     p);
+      var down = (i===N-1) ? 1 : 1-ss((i+1)/N-h,(i+1)/N+h, p);
+      var op=up*down;
+      op=Math.max(0,Math.min(1,op));
+      nodes[i].el.style.opacity=op.toFixed(3);
+    }
+
+    var gd=ss(0.10,0.92,p);
+    for(var j=0;j<N;j++){
+      var dj=Math.max(0,Math.min(1, gd*0.78 + (j===idx?lt:0)*0.30 ));
+      nodes[j].dusk.style.opacity=dj.toFixed(3);
+    }
+
+    wash.style.background=sky(p);
+
+    var mins=5*60+40+p*(13*60+30);
+    var hh=Math.floor(mins/60), mm=Math.round(mins%60);
+    if(mm===60){hh++;mm=0;}
+    elK.textContent=(hh<10?'0':'')+hh+':'+(mm<10?'0':'')+mm;
+
+    if(idx!==lastIdx){
+      lastIdx=idx;
+      elT.textContent=SCENES[idx].t;
+      elL.textContent=SCENES[idx].l;
+      elC.textContent=SCENES[idx].c;
+      ensure(idx); ensure(idx+1); ensure(idx-1);
+    }
+    elB.style.right=(100-p*100).toFixed(2)+'%';
+    elH.style.opacity=p>0.015?'0':'1';
+  }
+  function onScroll(){ if(!ticking){ ticking=true; requestAnimationFrame(render); } }
+  window.addEventListener('scroll',onScroll,{passive:true});
+  window.addEventListener('resize',onScroll);
+  render();
+})();
+</script>
 
 <!-- 01 SERVICES -->
 <section id="services">
