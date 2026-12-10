@@ -2,6 +2,9 @@
 (function () {
   'use strict';
 
+  /* progressive enhancement flag — without JS the .reveal blocks stay visible */
+  document.documentElement.classList.add('js');
+
   /* sticky header shadow */
   var head = document.querySelector('.site-head');
   if (head) {
@@ -62,7 +65,7 @@
         'Notes: ' + (d.get('notes') || '')
       ];
       var text = encodeURIComponent(lines.join('\n'));
-      window.open('https://wa.me/919605012345?text=' + text, '_blank', 'noopener');
+      window.open('https://wa.me/918891230464?text=' + text, '_blank', 'noopener');
       var ok = form.querySelector('[data-enquiry-note]');
       if (ok) {
         ok.textContent = 'Opening WhatsApp with your details — press send and we will reply within the hour.';
