@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live The Day Holidays — Flights, Hotels, Cabs &amp; Visa, Worldwide</title>
+<title>Live The Day Holidays — Travel Beyond Expectations | Flights, Hotels, Cabs &amp; Visa</title>
 <meta name="description" content="Live The Day Holidays, Kochi. Flights, hotels, cabs and visa for travel anywhere in the world. Kerala is our signature product: 19 destinations, six package styles, contracted hotels, planned by an agent that answers in seconds.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
@@ -156,6 +156,50 @@ section{padding:clamp(52px,7.5vw,100px) 0}
 .price small{display:block;font-family:var(--sans);font-size:.58rem;letter-spacing:.11em;text-transform:uppercase;color:var(--muted);margin-top:.28rem}
 .pkg-btn{border:1px solid var(--line);background:transparent;padding:.48rem .75rem;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.2s;white-space:nowrap}
 .pkg-btn:hover{background:var(--deep);color:var(--cream);border-color:var(--deep)}
+
+/* ===== SPLIT HERO (v5) ===== */
+.hero-split{position:relative;min-height:clamp(620px,86vh,900px);display:flex;align-items:center;overflow:hidden;background:var(--deep);padding-bottom:clamp(86px,9vw,104px)}
+.hs-img{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:center 58%;z-index:0}
+.hs-img.l{background-image:url('assets/hero-kerala.jpg');clip-path:polygon(0 0,56% 0,calc(56% - 110px) 100%,0 100%)}
+.hs-img.r{background-image:url('assets/hero-santorini.jpg');clip-path:polygon(56% 0,100% 0,100% 100%,calc(56% - 110px) 100%)}
+.hs-seam{position:absolute;inset:0;z-index:1;background:var(--paper);clip-path:polygon(calc(56% + 1px) 0,calc(56% + 6px) 0,calc(56% - 105px) 100%,calc(56% - 110px) 100%)}
+.hs-scrim{position:absolute;inset:0;z-index:2;background:linear-gradient(96deg,rgba(6,20,15,.9) 0%,rgba(6,20,15,.66) 34%,rgba(6,20,15,.26) 60%,rgba(6,20,15,.6) 100%)}
+.hs-in{position:relative;z-index:3;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;width:100%}
+.hs-copy{max-width:560px;color:#fff}
+.hs-copy .kicker{color:var(--gold-lt)}
+.hs-copy h1{color:#fff;margin:.75rem 0 1.05rem;font-size:clamp(2.15rem,4.5vw,3.7rem);line-height:1.02;text-shadow:0 2px 34px rgba(0,0,0,.4)}
+.hs-copy h1 em{font-style:italic;color:var(--gold-lt)}
+.hs-copy .lede{color:rgba(255,255,255,.88);font-size:1rem;max-width:52ch;margin-bottom:1.75rem}
+.hs-note{margin-top:1.05rem;font-size:.72rem;letter-spacing:.06em;color:rgba(255,255,255,.68)}
+.hs-note .ml-tag{color:var(--gold-lt)}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 14px 30px -14px rgba(184,137,60,.95)}
+.btn-gold:hover{background:#a2762f;transform:translateY(-1px)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.12);color:#fff}
+.acard-hero{background:rgba(251,248,241,.97);backdrop-filter:blur(10px);box-shadow:0 28px 70px -28px rgba(0,0,0,.65)}
+.hsb{position:absolute;left:0;right:0;bottom:0;z-index:4;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.1);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.26)}
+.hsb-item{padding:1.05rem clamp(14px,2vw,26px);border-right:1px solid rgba(255,255,255,.18);color:#fff}
+.hsb-item:last-child{border-right:0}
+.hsb-item b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:400;line-height:1.15}
+.hsb-item span{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.nav-cta{background:var(--gold);color:#fff;border-radius:100px;padding:.62rem 1.25rem}
+.nav-cta:hover{background:#a2762f}
+@media(max-width:1080px){
+  .hs-in{grid-template-columns:1fr;gap:1.6rem}
+  .hs-img.r,.hs-seam{display:none}
+  .hs-img.l{clip-path:none}
+  .hs-scrim{background:linear-gradient(100deg,rgba(6,20,15,.9),rgba(6,20,15,.55))}
+  .acard-hero{max-width:520px}
+  .hsb{grid-template-columns:repeat(2,1fr)}
+  .hsb-item:nth-child(2){border-right:0}
+  .hsb-item:nth-child(1),.hsb-item:nth-child(2){border-bottom:1px solid rgba(255,255,255,.18)}
+}
+@media(max-width:640px){
+  .hero-split{min-height:auto;padding-top:clamp(36px,8vw,60px);padding-bottom:clamp(196px,52vw,220px)}
+  .hsb-item b{font-size:1.2rem}
+  .hsb-item span{font-size:.52rem;letter-spacing:.14em}
+}
+
 </style>
 </head>
 <body>
@@ -311,41 +355,43 @@ footer .ml{color:var(--gold-light,rgba(220,193,145,.35));font-size:.78rem;margin
 <main id="top">
 
 <!-- HERO -->
-<section class="hero" style="padding-bottom:0">
-  <div class="wrap">
-    <div class="hero-grid">
-      <div>
-        <span class="kicker">Flights · Hotels · Cabs · Visa — worldwide</span>
-        <h1 class="display">The world, booked.<br>Kerala, <em>mastered</em>.</h1>
-        <p class="lede">Live The Day is a travel house in Kochi that books the whole journey anywhere on the map — flights, hotels, cabs on the ground, and the visa that gets you there. Kerala is the one product we know deepest: 19 destinations, six package styles, contracted hotels and our own ground handling.</p>
-        <div class="hero-actions">
-          <button class="btn btn-solid" onclick="document.getElementById('builder').scrollIntoView()">Build my trip →</button>
-          <a class="btn btn-ghost" href="#packages">See packages</a>
-        </div>
-        <p class="hero-note"><span class="ml-tag">ദിവസം ജീവിക്കൂ</span> — live the day. Quotes are indicative until the desk confirms.</p>
-      </div>
+<section class="hero-split" aria-label="Live The Day Holidays">
+  <div class="hs-img l" role="img" aria-label="Sunrise over the Kerala backwaters, a houseboat on still water"></div>
+  <div class="hs-img r" role="img" aria-label="Golden hour over Oia, Santorini, blue domes above the caldera"></div>
+  <div class="hs-seam" aria-hidden="true"></div>
+  <div class="hs-scrim" aria-hidden="true"></div>
 
-      <aside class="acard" aria-label="Live travel agent">
-        <div class="acard-top">
-          <span class="pulse"></span>
-          <span class="who">Tara</span>
-          <span class="st">online · replies in ~9s</span>
-        </div>
-        <div class="acard-body" id="chatBody"></div>
-        <form class="acard-foot" onsubmit="return heroSend(event)">
-          <input id="chatInput" placeholder="Ask: flights to Dubai, or a Kerala honeymoon…" autocomplete="off" aria-label="Message Tara">
-          <button type="submit" aria-label="Send">→</button>
-        </form>
-      </aside>
+  <div class="wrap hs-in">
+    <div class="hs-copy">
+      <span class="kicker">Travel beyond expectations</span>
+      <h1 class="display">The world, booked.<br>Kerala, <em>mastered</em>.</h1>
+      <p class="lede">Flights, hotels, cabs and visa for travel anywhere on the map — plus Kerala, the one product we know deepest: 19 destinations, six package styles, contracted hotels and our own ground handling.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="document.getElementById('builder').scrollIntoView()">Build my trip →</button>
+        <a class="btn btn-line" href="#packages">See packages</a>
+      </div>
+      <p class="hs-note"><span class="ml-tag">ദിവസം ജീവിക്കൂ</span> — live the day. Quotes are indicative until the desk confirms.</p>
     </div>
+
+    <aside class="acard acard-hero" aria-label="Live travel agent">
+      <div class="acard-top">
+        <span class="pulse"></span>
+        <span class="who">Tara</span>
+        <span class="st">online · replies in ~9s</span>
+      </div>
+      <div class="acard-body" id="chatBody"></div>
+      <form class="acard-foot" onsubmit="return heroSend(event)">
+        <input id="chatInput" placeholder="Ask: flights to Dubai, or a Kerala honeymoon…" autocomplete="off" aria-label="Message Tara">
+        <button type="submit" aria-label="Send">→</button>
+      </form>
+    </aside>
   </div>
-  <div class="strip">
-    <div class="strip-in">
-      <div class="stat"><b id="s-enq">128</b><span class="livedot"><span class="pulse"></span>Enquiries this month</span></div>
-      <div class="stat"><b id="s-reply">9s</b><span>Median first reply</span></div>
-      <div class="stat"><b id="s-trips">42</b><span>Trips in build right now</span></div>
-      <div class="stat"><b>4.9<span style="font-size:1rem">/5</span></b><span>Post-trip rating, 12 months</span></div>
-    </div>
+
+  <div class="hsb">
+    <div class="hsb-item"><b>11</b><span>Years on the road</span></div>
+    <div class="hsb-item"><b>50,000+</b><span>Travellers booked</span></div>
+    <div class="hsb-item"><b>24/7</b><span>A real desk, all hours</span></div>
+    <div class="hsb-item"><b>Best assured</b><span>Rates, in writing</span></div>
   </div>
 </section>
 
@@ -855,7 +901,7 @@ function buildTrip(){
     <p class="caveat">Indicative. Built on contracted rates for ${month}; peak surcharge, flights and personal expenses excluded. The desk confirms the figure in writing against live availability.</p>`;
   document.getElementById('outStamp').textContent='built just now';
   window.__brief={nights,pax,tier,month,picks,perPerson,total};
-  pulseStat('s-trips');
+  if(document.getElementById('s-trips')) pulseStat('s-trips');
 }
 
 function sendToDesk(){
@@ -988,10 +1034,11 @@ window.addEventListener('load',()=>{
 /* live stat drift */
 function greetStat(){
   const e=document.getElementById('s-enq');
+  if(!e) return;
   let n=+e.textContent;
   setInterval(()=>{ if(Math.random()>.72){n++;e.textContent=n;pulseStat('s-enq');} },9000);
   const r=document.getElementById('s-reply');
-  setInterval(()=>{ r.textContent=(7+Math.floor(Math.random()*5))+'s'; },11000);
+  if(r) setInterval(()=>{ r.textContent=(7+Math.floor(Math.random()*5))+'s'; },11000);
 }
 </script>
 </body>
