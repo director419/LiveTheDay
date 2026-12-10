@@ -1,0 +1,8 @@
+# terrain camera keyframes - units are metres, Y up, origin at map centre
+# footprint 260 (W-E, x) x 420 (N-S, z); sea on -x, Ghats on +x
+# stage | position x y z | look-at x y z
+sunrise-on-water         pos -118.0 16.0 -186.0  look -96.0 1.0 -120.0
+mid-morning-backwaters   pos -92.0 42.0 -96.0  look -62.0 2.0 -30.0
+noon-ghats               pos -30.0 78.0 40.0  look 108.0 40.0 96.0
+afternoon-tea-slopes     pos 34.0 70.0 176.0  look 100.0 34.0 120.0
+dusk-coast               pos -74.0 52.0 196.0  look -112.0 2.0 120.0
