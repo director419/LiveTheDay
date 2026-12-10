@@ -117,6 +117,32 @@
   </div>
 </section>
 
+<!-- ============ RELIEF / SCROLL FLIGHT ============ -->
+<section class="relief" id="relief" data-relief aria-label="Kerala, from the water up">
+  <div class="relief__sticky">
+    <div class="relief__stage-canvas" aria-hidden="true"></div>
+    <div class="relief__poster" aria-hidden="true">
+      <img src="assets/terrain-poster.jpg" alt="" loading="lazy" decoding="async">
+    </div>
+    <div class="relief__scrim" aria-hidden="true"></div>
+    <div class="wrap relief__inner">
+      <div class="relief__copy">
+        <p class="eyebrow eyebrow--light">Kerala, from the water up</p>
+        <h2>One small state.<br>All of it ours.</h2>
+        <p class="relief__lede">Coast, backwater, ghats and tea slope — the whole of Kerala in a single relief.
+          Scroll, and the camera crosses it the way a week here actually goes.</p>
+      </div>
+      <ol class="relief__stages">
+        <li data-stage><b>06:10 · Alleppey</b><span>The water is still. The first boat is already out.</span></li>
+        <li data-stage><b>09:40 · The backwaters</b><span>Four hundred metres of green between you and the far bank.</span></li>
+        <li data-stage><b>12:30 · The Ghats</b><span>The plains end and the ridge begins, straight up.</span></li>
+        <li data-stage><b>16:00 · Munnar</b><span>Tea terraces, cut in steps, a hundred and fifty years old.</span></li>
+        <li data-stage><b>18:45 · Kochi</b><span>Back on the coast, and the lights come on.</span></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
 <!-- ============ WHY US ============ -->
 <section class="section">
   <div class="wrap split">
@@ -318,6 +344,10 @@
   </div>
 </footer>
 
+<script type="importmap">
+{"imports":{"three":"./assets/vendor/three/three.module.js","three/addons/":"./assets/vendor/three/addons/"}}
+</script>
 <script src="assets/js/site.js"></script>
+<script type="module" src="assets/js/terrain.js"></script>
 </body>
 </html>
