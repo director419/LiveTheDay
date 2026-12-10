@@ -140,6 +140,25 @@ section{padding:clamp(52px,7.5vw,100px) 0}
 .dest p{font-size:.75rem;line-height:1.48;color:var(--muted);margin-top:auto}
 .dest .tag{position:absolute;top:1rem;right:.9rem;font-size:.53rem;letter-spacing:.12em;text-transform:uppercase;color:var(--teal);background:rgba(28,87,71,.08);padding:.12rem .4rem}
 
+
+/* KERALA MOSAIC */
+.mosaic{margin-top:clamp(30px,4.5vw,54px);display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:clamp(120px,13vw,168px);grid-auto-flow:dense;gap:7px}
+.mo{position:relative;overflow:hidden;background:var(--deep);display:block;text-decoration:none;isolation:isolate}
+.mo img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .8s cubic-bezier(.19,.7,.2,1),filter .5s;filter:saturate(1.04) contrast(1.02)}
+.mo:hover img{transform:scale(1.06)}
+.mo::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(5,24,19,.86) 0%,rgba(5,24,19,.28) 40%,rgba(5,24,19,0) 72%);pointer-events:none;z-index:1}
+.mo figcaption{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:.8rem .95rem;color:#fff}
+.mo .mo-name{display:block;font-size:.86rem;font-weight:600;line-height:1.25}
+.mo .mo-sub{display:block;font-size:.55rem;letter-spacing:.19em;text-transform:uppercase;color:#e6c88e;margin-top:.22rem}
+.mo::before{content:"";position:absolute;left:0;top:0;bottom:0;width:2px;background:var(--gold);z-index:3;transform:scaleY(0);transform-origin:bottom;transition:transform .4s}
+.mo:hover::before{transform:scaleY(1)}
+.mo.a{grid-column:span 2;grid-row:span 2}
+.mo.b{grid-column:span 2}
+.mo.c{grid-row:span 2}
+.mosaic-credit{font-size:.62rem;color:var(--muted);margin-top:.7rem;letter-spacing:.02em}
+@media(max-width:900px){.mosaic{grid-template-columns:repeat(2,1fr);grid-auto-rows:clamp(110px,20vw,150px)}.mo.a{grid-column:span 2;grid-row:span 1}.mo.c{grid-row:span 1}}
+@media(max-width:560px){.mosaic{grid-template-columns:1fr;grid-auto-rows:158px}.mo.a,.mo.b{grid-column:span 1}}
+
 /* PACKAGES */
 .pkg-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
 .pkg{border:1px solid var(--line);background:var(--white);display:flex;flex-direction:column;transition:.3s}
@@ -454,6 +473,51 @@ footer .ml{color:var(--gold-light,rgba(220,193,145,.35));font-size:.78rem;margin
     </div>
 
     <div class="dest-grid" id="destGrid"></div>
+
+    <div class="mosaic">
+      <a class="mo a" href="#enquire" aria-label="Alleppey backwaters">
+        <img src="assets/kerala-alleppey.jpg" alt="Alleppey backwaters" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Alleppey backwaters</span><span class="mo-sub">Houseboats · Alappuzha</span></figcaption>
+      </a>
+      <a class="mo b" href="#enquire" aria-label="Munnar tea country">
+        <img src="assets/kerala-munnar.jpg" alt="Munnar tea country" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Munnar tea country</span><span class="mo-sub">High range · Idukki</span></figcaption>
+      </a>
+      <a class="mo c" href="#enquire" aria-label="Varkala cliff">
+        <img src="assets/kerala-varkala.jpg" alt="Varkala cliff" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Varkala cliff</span><span class="mo-sub">Coast · Thiruvananthapuram</span></figcaption>
+      </a>
+      <a class="mo " href="#enquire" aria-label="Fort Kochi">
+        <img src="assets/kerala-kochi.jpg" alt="Fort Kochi" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Fort Kochi</span><span class="mo-sub">Harbour · Ernakulam</span></figcaption>
+      </a>
+      <a class="mo " href="#enquire" aria-label="Periyar wilderness">
+        <img src="assets/kerala-thekkady.jpg" alt="Periyar wilderness" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Periyar wilderness</span><span class="mo-sub">Wild · Thekkady</span></figcaption>
+      </a>
+      <a class="mo c" href="#enquire" aria-label="Theyyam ritual">
+        <img src="assets/kerala-theyyam.jpg" alt="Theyyam ritual" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Theyyam ritual</span><span class="mo-sub">Culture · Malabar</span></figcaption>
+      </a>
+      <a class="mo b" href="#enquire" aria-label="Athirappilly falls">
+        <img src="assets/kerala-athirapilly.jpg" alt="Athirappilly falls" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Athirappilly falls</span><span class="mo-sub">Rainforest · Thrissur</span></figcaption>
+      </a>
+      <a class="mo " href="#enquire" aria-label="Kovalam sands">
+        <img src="assets/kerala-kovalam.jpg" alt="Kovalam sands" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Kovalam sands</span><span class="mo-sub">Beach · Kovalam</span></figcaption>
+      </a>
+      <a class="mo " href="#enquire" aria-label="Wayanad hills">
+        <img src="assets/kerala-wayanad.jpg" alt="Wayanad hills" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Wayanad hills</span><span class="mo-sub">High range · Wayanad</span></figcaption>
+      </a>
+      <a class="mo b" href="#enquire" aria-label="Kathakali">
+        <img src="assets/kerala-kathakali.jpg" alt="Kathakali" loading="lazy" decoding="async">
+        <figcaption><span class="mo-name">Kathakali</span><span class="mo-sub">Performing art · Kerala</span></figcaption>
+      </a>
+    </div>
+    <p class="mosaic-credit">Photographs: Wikimedia Commons contributors, CC BY-SA. Representative views &mdash; every itinerary is built on the ground, on your dates.</p>
+
   </div>
 </section>
 
