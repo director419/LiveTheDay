@@ -120,24 +120,38 @@
 <!-- ============ RELIEF / SCROLL FLIGHT ============ -->
 <section class="relief" id="relief" data-relief aria-label="Kerala, from the water up">
   <div class="relief__sticky">
-    <div class="relief__stage-canvas" aria-hidden="true"></div>
-    <div class="relief__poster" aria-hidden="true">
-      <img src="assets/terrain-poster.jpg" alt="" loading="lazy" decoding="async">
+    <div class="relief__stack" aria-hidden="true">
+      <picture class="relief__grade" data-grade="0">
+        <source media="(max-width:900px)" srcset="assets/relief/hero-dawn-900.jpg">
+        <img src="assets/relief/hero-dawn.jpg" alt="" width="1920" height="1080" fetchpriority="high" decoding="async">
+      </picture>
+      <picture class="relief__grade" data-grade="1">
+        <source media="(max-width:900px)" srcset="assets/relief/hero-noon-900.jpg">
+        <img src="assets/relief/hero-noon.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+      </picture>
+      <picture class="relief__grade" data-grade="2">
+        <source media="(max-width:900px)" srcset="assets/relief/hero-dusk-900.jpg">
+        <img src="assets/relief/hero-dusk.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+      </picture>
+      <picture class="relief__grade" data-grade="3">
+        <source media="(max-width:900px)" srcset="assets/relief/hero-night-900.jpg">
+        <img src="assets/relief/hero-night.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+      </picture>
     </div>
     <div class="relief__scrim" aria-hidden="true"></div>
     <div class="wrap relief__inner">
       <div class="relief__copy">
         <p class="eyebrow eyebrow--light">Kerala, from the water up</p>
         <h2>One small state.<br>All of it ours.</h2>
-        <p class="relief__lede">Coast, backwater, ghats and tea slope — the whole of Kerala in a single relief.
-          Scroll, and the camera crosses it the way a week here actually goes.</p>
+        <p class="relief__lede">Coast, backwater, ghats and tea slope &mdash; the whole of Kerala in one relief,
+          drawn from real satellite elevation. Scroll, and the day crosses it the way a week here actually goes.</p>
       </div>
       <ol class="relief__stages">
-        <li data-stage><b>06:10 · Alleppey</b><span>The water is still. The first boat is already out.</span></li>
-        <li data-stage><b>09:40 · The backwaters</b><span>Four hundred metres of green between you and the far bank.</span></li>
-        <li data-stage><b>12:30 · The Ghats</b><span>The plains end and the ridge begins, straight up.</span></li>
-        <li data-stage><b>16:00 · Munnar</b><span>Tea terraces, cut in steps, a hundred and fifty years old.</span></li>
-        <li data-stage><b>18:45 · Kochi</b><span>Back on the coast, and the lights come on.</span></li>
+        <li data-stage><b>06:10 &middot; Alleppey</b><span>The water is still. The first boat is already out.</span></li>
+        <li data-stage><b>09:40 &middot; The backwaters</b><span>Four hundred metres of green between you and the far bank.</span></li>
+        <li data-stage><b>12:30 &middot; The Ghats</b><span>The plains end and the ridge begins, straight up.</span></li>
+        <li data-stage><b>16:00 &middot; Munnar</b><span>Tea terraces, cut in steps, a hundred and fifty years old.</span></li>
+        <li data-stage><b>18:45 &middot; Kochi</b><span>Back on the coast, and the lights come on.</span></li>
       </ol>
     </div>
   </div>
@@ -344,10 +358,7 @@
   </div>
 </footer>
 
-<script type="importmap">
-{"imports":{"three":"./assets/vendor/three/three.module.js","three/addons/":"./assets/vendor/three/addons/"}}
-</script>
 <script src="assets/js/site.js"></script>
-<script type="module" src="assets/js/terrain.js"></script>
+<script src="assets/js/relief.js" defer></script>
 </body>
 </html>
