@@ -3,227 +3,267 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live The Day Holidays — The world, arranged. Kerala, by heart.</title>
-<meta name="description" content="Family holidays and honeymoons planned end to end: flights, visas, hotels and transfers worldwide, with Kerala — our home — done deeper than anyone.">
+<title>Live The Day Holidays — flown, visaed, checked in. Kochi, since 2011.</title>
+<meta name="description" content="Family holidays and honeymoons arranged end to end — flights, visas, stays and transfers anywhere in the world. A small travel office in Kochi, Kerala, since 2011.">
 <link rel="canonical" href="https://www.livetheday.co.in/">
-<meta name="theme-color" content="#050e1a">
+<meta name="theme-color" content="#f6f1e7">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Live The Day Holidays — the world, arranged. Kerala, by heart.">
-<meta property="og:description" content="Family holidays and honeymoons, planned end to end. Flights, visa, hotels, transfers and tour packages.">
+<meta property="og:title" content="Live The Day Holidays — flown, visaed, checked in.">
+<meta property="og:description" content="Family holidays and honeymoons, arranged end to end. Kochi, Kerala, since 2011.">
 <meta property="og:image" content="https://www.livetheday.co.in/assets/og-cover.jpg">
 <meta property="og:url" content="https://www.livetheday.co.in/">
 <meta property="og:site_name" content="Live The Day Holidays">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="icon" href="/assets/logo.png">
-<link rel="apple-touch-icon" href="/assets/logo.png">
-<link rel="preload" as="image" href="/assets/journey/kerala-munnar-dawn.jpg">
-<link rel="stylesheet" href="/assets/css/site.css">
-<script type="importmap">
-{ "imports": { "three": "/assets/vendor/three.module.min.js" } }
-</script>
+<link rel="icon" href="assets/logo.png">
+<link rel="apple-touch-icon" href="assets/logo.png">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..700;1,9..144,300..600&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/journal.css">
+<link rel="preload" as="image" href="assets/hero-kerala.jpg" fetchpriority="high">
 </head>
-<body>
 
-<canvas id="gl" aria-hidden="true"></canvas>
-<div class="scrim" aria-hidden="true"></div>
+<body data-tone="dawn">
 
-<header class="bar">
-  <a class="mark" href="/" aria-label="Live The Day Holidays">
-    <img src="/assets/logo.png" alt="Live The Day Holidays" width="168" height="76">
+<div class="sky" aria-hidden="true">
+  <div class="s s-dawn"></div>
+  <div class="s s-day"></div>
+  <div class="s s-gold"></div>
+  <div class="s s-dusk"></div>
+  <div class="s s-night"></div>
+</div>
+
+<a class="skip" href="#plan">Skip to contact</a>
+
+<header class="top">
+  <a class="mark" href="#top" aria-label="Live The Day Holidays, back to top">
+    <img class="logo-ink" src="assets/logo-forest.png" alt="Live The Day Holidays" width="180" height="82">
+    <img class="logo-chalk" src="assets/logo-cream.png" alt="" aria-hidden="true" width="180" height="82">
   </a>
-  <nav>
-    <a href="#journeys">Journeys</a>
+  <nav class="nav">
+    <a href="#twice">Places</a>
     <a href="#kerala">Kerala</a>
     <a href="#art">The art</a>
-    <a class="cta-line" href="#plan">Plan a trip</a>
+    <a href="#plan">Contact</a>
   </nav>
+  <a class="tel" href="tel:+918891230464">+91 88912 30464</a>
 </header>
 
-<main>
+<div class="rail" aria-hidden="true"><span id="railTime">05:40</span></div>
 
-<section class="hero" id="top">
-  <div class="hero-inner">
-    <p class="eyebrow">Kochi · since 2011 · family &amp; honeymoon travel</p>
-    <h1>The world,<br><em>arranged.</em><br>Kerala, by heart.</h1>
-    <p class="lede">Flights, visas, hotels, cars and the whole itinerary — one desk, one person answerable to you, from the first call to the ride home.</p>
-    <div class="hero-actions">
-      <a class="btn solid" href="#plan">Plan my journey</a>
-      <a class="btn ghost" href="#kerala">Kerala, properly</a>
-    </div>
-    <dl class="hero-facts">
-      <div><dt>Six</dt><dd>continents covered</dd></div>
-      <div><dt>Kerala</dt><dd>our own ground</dd></div>
-      <div><dt>1:1</dt><dd>a planner, not a bot</dd></div>
-    </dl>
-  </div>
-  <p class="scrollhint" aria-hidden="true">scroll — dawn to night</p>
-</section>
+<main id="top">
 
-<section class="band" id="services">
-  <div class="wrap">
-    <p class="eyebrow">What the desk does</p>
-    <h2>Every moving part, held by one hand.</h2>
-    <ul class="four">
-      <li>
-        <span class="num">01</span>
-        <h3>Flights</h3>
-        <p>Routes, fares, stopovers and the seats that actually suit a family. Reissues handled by us, not by you on hold.</p>
-      </li>
-      <li>
-        <span class="num">02</span>
-        <h3>Visas</h3>
-        <p>Schengen, UK, US, UAE, Japan, Southeast Asia. Documents checked twice before filing, appointments booked around you.</p>
-      </li>
-      <li>
-        <span class="num">03</span>
-        <h3>Stays</h3>
-        <p>Hotels, resorts, houseboats and homestays — chosen for the room it will be in, not the star rating it prints.</p>
-      </li>
-      <li>
-        <span class="num">04</span>
-        <h3>Cars &amp; transfers</h3>
-        <p>Airport to doorstep, driver you can ring, child seats and a car that fits the luggage. No last-minute auction at the kerb.</p>
-      </li>
-    </ul>
-  </div>
-</section>
-
-<section class="band" id="journeys">
-  <div class="wrap">
-    <p class="eyebrow">Outward</p>
-    <h2>Six continents, and the ones that suit a family.</h2>
-    <p class="sub">We plan worldwide. These are the journeys we are asked for most.</p>
-    <div class="journeys">
-      <article>
-        <img src="/assets/journey/world-santorini.jpg" alt="Santorini caldera at golden hour" loading="lazy">
-        <h3>Santorini &amp; the Cyclades</h3>
-        <p>Greece · island-hopping without the ferry chaos</p>
-      </article>
-      <article>
-        <img src="/assets/journey/world-kyoto.jpg" alt="Kyoto temple lane in autumn" loading="lazy">
-        <h3>Kyoto &amp; Kansai</h3>
-        <p>Japan · temples, ryokan, autumn leaves</p>
-      </article>
-      <article>
-        <img src="/assets/journey/world-alps.jpg" alt="Alpine valley with snow peaks" loading="lazy">
-        <h3>The Alps, by rail-cable-car</h3>
-        <p>Switzerland &amp; Austria · summer in the high valleys</p>
-      </article>
-      <article>
-        <img src="/assets/journey/world-dubai.jpg" alt="Dubai skyline at dusk" loading="lazy">
-        <h3>Dubai &amp; Abu Dhabi</h3>
-        <p>UAE · the short-haul one that still feels far</p>
-      </article>
-    </div>
-  </div>
-</section>
-
-<section class="band" id="kerala">
-  <div class="wrap">
-    <p class="eyebrow">Home ground</p>
-    <h2>Kerala is not a package here. It is where we live.</h2>
-    <p class="sub">We know the road to Munnar before dawn, which houseboat captain keeps a clean galley, and where the theyyam will be on a Tuesday. That is the difference between a booking and a memory.</p>
-    <div class="split">
-      <figure class="tall">
-        <img src="/assets/journey/kerala-munnar-dawn.jpg" alt="Munnar tea country at first light" loading="lazy">
-        <figcaption>Munnar — first light over the tea line</figcaption>
-      </figure>
-      <div class="pairs">
-        <figure>
-          <img src="/assets/journey/kerala-houseboat.jpg" alt="Houseboat on the Alleppey backwaters" loading="lazy">
-          <figcaption>Alleppey — a kettuvallam at its own pace</figcaption>
-        </figure>
-        <figure>
-          <img src="/assets/journey/kerala-theyyam.jpg" alt="Theyyam ritual in north Kerala" loading="lazy">
-          <figcaption>North Malabar — the theyyam season</figcaption>
-        </figure>
+  <!-- DAWN -->
+  <section class="hero" data-tone="dawn" data-clock="05:40">
+    <div class="hero-copy">
+      <p class="kicker">Kochi · Kerala · since 2011</p>
+      <h1>Flown, visaed,<br><em>checked in.</em></h1>
+      <p class="lede">Family holidays and honeymoons, arranged end to end — the flights, the paperwork, the room with the view, the driver who knows the road.</p>
+      <p class="lede lede-quiet">Anywhere in the world. Kerala is where we live, so it is where we go deepest.</p>
+      <div class="acts">
+        <a class="btn" href="https://wa.me/918891230464">Plan a trip</a>
+        <a class="lnk" href="#twice">See where we go</a>
       </div>
     </div>
-    <ul class="routes">
-      <li><b>Backwaters</b> — Alleppey, Kumarakom, a night aboard, a morning on a canoe.</li>
-      <li><b>High ranges</b> — Munnar, Thekkady, cardamom air and the ghat road at 6 am.</li>
-      <li><b>Malabar</b> — Theyyam, Bekal, and the quiet north most itineraries skip.</li>
-      <li><b>Coast</b> — Fort Kochi, Marari, Varkala. Slow, warm, salt in everything.</li>
-    </ul>
-  </div>
-</section>
+    <figure class="hero-shot">
+      <img src="assets/hero-kerala.jpg" srcset="assets/hero-kerala-sm.jpg 960w, assets/hero-kerala-1200.jpg 1200w, assets/hero-kerala.jpg 1920w" sizes="(max-width:1080px) 100vw, 52vw" alt="Backwater and palm at first light, Kerala" width="1920" height="1040" fetchpriority="high" decoding="async">
+      <figcaption>Alappuzha district, before the boats.</figcaption>
+    </figure>
+    <div class="hero-foot">
+      <span>9:30 – 19:00 IST, Monday to Saturday</span>
+      <span class="hero-scroll">Scroll, and the day moves</span>
+    </div>
+  </section>
 
-<section class="band" id="art">
-  <div class="wrap">
-    <p class="eyebrow">The wall, the wood, the face</p>
-    <h2>Our palette comes from the murals.</h2>
-    <p class="sub">Ochre, indigo and lamp black, painted on temple walls for four hundred years before anyone called it a brand colour.</p>
-  </div>
-  <div class="strip">
-    <figure><img src="/assets/art/art-mural-krishnapuram.jpg" alt="Kerala temple mural" loading="lazy"><figcaption>Mural</figcaption></figure>
-    <figure><img src="/assets/art/art-theyyam-ritual.jpg" alt="Theyyam performer in full costume" loading="lazy"><figcaption>Theyyam</figcaption></figure>
-    <figure><img src="/assets/art/art-kathakali-chutti.jpg" alt="Kathakali chutti make-up" loading="lazy"><figcaption>Kathakali, chutti</figcaption></figure>
-    <figure><img src="/assets/art/art-mural-kalyana.jpg" alt="Kerala temple mural, Kalyana detail" loading="lazy"><figcaption>Mural, Kalyana</figcaption></figure>
-    <figure><img src="/assets/art/art-mural-mattancherry.jpg" alt="Mattancherry mural detail" loading="lazy"><figcaption>Mattancherry</figcaption></figure>
-    <figure><img src="/assets/art/art-theyyam-shagil.jpg" alt="Theyyam performer, painted face" loading="lazy"><figcaption>Theyyam, the face</figcaption></figure>
-        <figure><img src="/assets/art/art-kathakali-minukka.jpg" alt="Kathakali eye make-up" loading="lazy"><figcaption>Minukka</figcaption></figure>
-  </div>
-</section>
+  <!-- MORNING -->
+  <section class="creed" data-tone="day" data-clock="07:10">
+    <p class="kicker reveal">What we take off your hands</p>
+    <h2 class="reveal">One office, one person,<br><em>the whole chain.</em></h2>
 
-<section class="band" id="plan">
-  <div class="wrap">
-    <p class="eyebrow">How it goes</p>
-    <h2>Three steps, and you are on your way.</h2>
-    <ol class="steps">
-      <li><b>Tell us the shape.</b> Who is travelling, the dates you can move, and roughly what you want to spend. A voice note is fine.</li>
-      <li><b>Two options, in writing.</b> A day-by-day itinerary with real hotels and real transfers, priced honestly. No surprises added later.</li>
-      <li><b>We hold, you fly.</b> Visas tracked, seats blocked, the driver's number in your phone before you leave.</li>
+    <ol class="ledger">
+      <li class="reveal"><span class="num">01</span><span class="lab">Flights</span><span class="say">Routes and fares we would put our own family on, including the connections that look fine on a screen and aren't.</span></li>
+      <li class="reveal"><span class="num">02</span><span class="lab">Visas</span><span class="say">Forms, appointments, photographs, and the covering letter nobody mentions until it is refused.</span></li>
+      <li class="reveal"><span class="num">03</span><span class="lab">Stays</span><span class="say">Chosen by hand. We have slept in a fair number of them, and we will say plainly when we have not.</span></li>
+      <li class="reveal"><span class="num">04</span><span class="lab">Roads</span><span class="say">Airport transfers, a car for the long day, a driver who knows your name at arrivals.</span></li>
+      <li class="reveal"><span class="num">05</span><span class="lab">The days between</span><span class="say">A full itinerary, hour by hour, that you are free to ignore entirely.</span></li>
     </ol>
 
-    <div class="contact-card">
-      <div>
-        <h3>Start here</h3>
-        <p>Write two lines about the trip. We reply the same working day.</p>
-        <p class="addr">
-          Live The Day Holidays Pvt Ltd<br>
-          4H, 4th Floor, Sunpaul Blueberry, Infopark Expressway, Kochi, Kerala<br>
-          <a href="mailto:director@livetheday.co.in">director@livetheday.co.in</a>
-        </p>
-      </div>
-      <form id="enq" novalidate>
-        <label>Your name<input name="name" required autocomplete="name" placeholder="Rajeev Purushothaman"></label>
-        <label>Phone or email<input name="reach" required placeholder="9846… or you@mail.com"></label>
-        <label>Where to<textarea name="detail" rows="3" placeholder="Munnar + Alleppey, 4 nights, 15 Jan, two of us" required></textarea></label>
-        <button class="btn solid" type="submit">Open the enquiry</button>
-        <p class="tiny" id="enqnote">Opens your mail app with the details filled in.</p>
-      </form>
+    <p class="honest reveal">We do not sell train tickets. Everything above, we do.</p>
+  </section>
+
+  <!-- MID-MORNING -->
+  <section class="twice" id="twice" data-tone="day" data-clock="09:30">
+    <div class="head">
+      <p class="kicker reveal">The same day, twice</p>
+      <h2 class="reveal">Every place has<br><em>a morning and an evening.</em></h2>
+      <p class="say reveal">Hover one. On a phone, tap it. The day crosses over.</p>
     </div>
-  </div>
-</section>
+
+    <div class="tiles">
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/munnar-dawn-sm.jpg" srcset="assets/kerala-twice/munnar-dawn-xs.jpg 640w, assets/kerala-twice/munnar-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="Munnar tea country at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/munnar-dusk-sm.jpg" srcset="assets/kerala-twice/munnar-dusk-xs.jpg 640w, assets/kerala-twice/munnar-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">Munnar</span><span class="where">Kerala, India</span><span class="note">Tea at first light. Forty greens before breakfast.</span></span>
+      </button>
+
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/alleppey-dawn-sm.jpg" srcset="assets/kerala-twice/alleppey-dawn-xs.jpg 640w, assets/kerala-twice/alleppey-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="A houseboat on the Alappuzha backwaters at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/alleppey-dusk-sm.jpg" srcset="assets/kerala-twice/alleppey-dusk-xs.jpg 640w, assets/kerala-twice/alleppey-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">Alappuzha</span><span class="where">Kerala, India</span><span class="note">A slow canal, dinner cooked on board.</span></span>
+      </button>
+
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/kyoto-dawn-sm.jpg" srcset="assets/kerala-twice/kyoto-dawn-xs.jpg 640w, assets/kerala-twice/kyoto-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="A Kyoto street at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/kyoto-dusk-sm.jpg" srcset="assets/kerala-twice/kyoto-dusk-xs.jpg 640w, assets/kerala-twice/kyoto-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">Kyoto</span><span class="where">Japan</span><span class="note">Bells at six. The same street empty by nine.</span></span>
+      </button>
+
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/santorini-dawn-sm.jpg" srcset="assets/kerala-twice/santorini-dawn-xs.jpg 640w, assets/kerala-twice/santorini-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="Santorini caldera at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/santorini-dusk-sm.jpg" srcset="assets/kerala-twice/santorini-dusk-xs.jpg 640w, assets/kerala-twice/santorini-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">Santorini</span><span class="where">Greece</span><span class="note">White walls, black sand, a sun in no hurry.</span></span>
+      </button>
+
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/dubai-dawn-sm.jpg" srcset="assets/kerala-twice/dubai-dawn-xs.jpg 640w, assets/kerala-twice/dubai-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="Dubai skyline at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/dubai-dusk-sm.jpg" srcset="assets/kerala-twice/dubai-dusk-xs.jpg 640w, assets/kerala-twice/dubai-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">Dubai</span><span class="where">United Arab Emirates</span><span class="note">The city that skips dusk entirely.</span></span>
+      </button>
+
+      <button class="tile reveal" type="button" aria-pressed="false">
+        <span class="pair">
+          <img src="assets/kerala-twice/alps-dawn-sm.jpg" srcset="assets/kerala-twice/alps-dawn-xs.jpg 640w, assets/kerala-twice/alps-dawn-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="Alpine peaks at dawn" width="1400" height="788" loading="lazy" decoding="async">
+          <img src="assets/kerala-twice/alps-dusk-sm.jpg" srcset="assets/kerala-twice/alps-dusk-xs.jpg 640w, assets/kerala-twice/alps-dusk-sm.jpg 900w" sizes="(max-width:720px) 92vw, (max-width:1080px) 45vw, 400px" alt="" aria-hidden="true" width="1400" height="788" loading="lazy" decoding="async">
+        </span>
+        <span class="cap"><span class="place">The Alps</span><span class="where">Switzerland</span><span class="note">Snow light is a different colour. Bring gloves.</span></span>
+      </button>
+    </div>
+
+    <p class="tail reveal">Somewhere else in mind? Say the name — <a href="https://wa.me/918891230464">that is the whole conversation</a>.</p>
+  </section>
+
+  <!-- NOON -->
+  <section class="kerala" id="kerala" data-tone="gold" data-clock="12:00">
+    <div class="wide reveal">
+      <img src="assets/terrain-poster.jpg" srcset="assets/terrain-poster-sm.jpg 960w, assets/terrain-poster-1200.jpg 1200w, assets/terrain-poster.jpg 1920w" sizes="100vw" alt="Kerala, from the Western Ghats down to the Arabian Sea" width="1920" height="1080" loading="lazy" decoding="async">
+    </div>
+    <div class="kerala-copy">
+      <p class="kicker reveal">Our own back yard</p>
+      <h2 class="reveal">Forty-four rivers,<br><em>one very narrow state.</em></h2>
+      <p class="say reveal">Kerala is a strip of coast with a mountain range at its back. In one day you can be cold in the tea at Munnar, wet under Athirapilly, and salt-dried at Varkala by dinner. It is why we build this state in layers, and why a Kerala week done properly is not a week of beaches.</p>
+      <ul class="places reveal">
+        <li>Munnar &amp; the high tea</li>
+        <li>Thekkady &amp; the reserve</li>
+        <li>Alappuzha, by boat</li>
+        <li>Fort Kochi &amp; Mattancherry</li>
+        <li>Varkala &amp; Kovalam</li>
+        <li>Wayanad, in the rains</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- AFTERNOON -->
+  <section class="art" id="art" data-tone="gold" data-clock="16:00">
+    <div class="head">
+      <p class="kicker reveal">Why we photograph this</p>
+      <h2 class="reveal">A state that was painting<br><em>before it was writing.</em></h2>
+      <p class="say reveal">Mural, wood, pigment and drum. Kerala's art is not decoration hung on a wall — it is in the temples, on the faces, in the yard at midnight. We build a day around seeing it properly.</p>
+    </div>
+
+    <div class="plates">
+      <figure class="reveal">
+        <img src="assets/art/art-mural-krishnapuram.jpg" alt="Mural at Krishnapuram, Kerala" width="1135" height="785" loading="lazy" decoding="async">
+        <figcaption>Krishnapuram, near Kayamkulam — mural, vegetable pigment.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/art/art-mural-mattancherry.jpg" alt="Mural at Mattancherry Palace, Kochi" width="1135" height="785" loading="lazy" decoding="async">
+        <figcaption>Mattancherry Palace, Kochi — the Dutch gave it, the walls kept it.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/art/art-wood-ettumanoor.jpg" alt="Wood carving at Ettumanoor, Kottayam" width="1135" height="785" loading="lazy" decoding="async">
+        <figcaption>Ettumanoor, Kottayam — a carved roof with no nail in it.</figcaption>
+      </figure>
+      <figure class="reveal">
+        <img src="assets/art/art-theyyam-ritual.jpg" alt="Theyyam ritual in north Malabar" width="1135" height="785" loading="lazy" decoding="async">
+        <figcaption>North Malabar — Theyyam, and the drum that starts at two in the morning.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- DUSK -->
+  <section class="work" data-tone="dusk" data-clock="18:20">
+    <div class="work-shot" aria-hidden="true">
+      <img src="assets/relief/hero-dusk.jpg" alt="" width="1920" height="1080" loading="lazy" decoding="async">
+    </div>
+    <div class="work-copy">
+      <p class="kicker reveal">How it actually works</p>
+      <h2 class="reveal">A small office, and<br><em>one name on your file.</em></h2>
+      <dl class="rules">
+        <div class="rule reveal"><dt>One person</dt><dd>The same colleague from your first message to your last boarding pass. No queue, no handover.</dd></div>
+        <div class="rule reveal"><dt>In writing</dt><dd>Every itinerary and every rupee in one document before you pay anything. What is included is listed, and so is what is not.</dd></div>
+        <div class="rule reveal"><dt>On the day</dt><dd>One number, 9:30 to 19:00. If your flight lands at three in the morning, we would rather you called than sat in a taxi rank.</dd></div>
+      </dl>
+      <p class="sign reveal">Live The Day Holidays Pvt Ltd — Kakkanad, Kochi</p>
+    </div>
+  </section>
+
+  <!-- NIGHT -->
+  <section class="plan" id="plan" data-tone="night" data-clock="21:00">
+    <div class="plan-inner">
+      <p class="kicker reveal">Start here</p>
+      <h2 class="reveal">Tell us four things.<br><em>We will do the rest.</em></h2>
+
+      <div class="four reveal">
+        <span><b>When</b></span><span><b>Who is travelling</b></span><span><b>How long</b></span><span><b>What it should feel like</b></span>
+      </div>
+
+      <div class="acts reveal">
+        <a class="btn btn-solid" href="https://wa.me/918891230464?text=Hello%20Live%20The%20Day%20%E2%80%94%20we%20would%20like%20to%20plan%20a%20trip.">WhatsApp us</a>
+        <a class="lnk" href="tel:+918891230464">+91 88912 30464</a>
+      </div>
+
+      <div class="card reveal">
+        <div>
+          <h3>Write</h3>
+          <p><a href="mailto:hello@livetheday.co.in">hello@livetheday.co.in</a></p>
+        </div>
+        <div>
+          <h3>Visit</h3>
+          <p>4H, 4th Floor, Sunpaul Blueberry<br>Infopark Expressway, Kakkanad<br>Kochi, Kerala 682042</p>
+        </div>
+        <div>
+          <h3>Hours</h3>
+          <p>9:30 – 19:00 IST<br>Monday to Saturday</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <img src="/assets/logo-cream.png" alt="Live The Day Holidays" width="150" height="68">
-    <p>The world, arranged. Kerala, by heart.</p>
-    <p class="fine">© <span id="yr">2026</span> Live The Day Holidays Pvt Ltd, Kochi, Kerala. Flights · visas · stays · transfers.</p>
-  </div>
+<footer class="foot">
+  <p>Live The Day Holidays Pvt Ltd · Kochi, Kerala, India</p>
+  <p class="foot-links">
+    <a href="#twice">Places</a>
+    <a href="#kerala">Kerala</a>
+    <a href="#art">The art</a>
+    <a href="tel:+918891230464">Call</a>
+    <a href="mailto:hello@livetheday.co.in">Email</a>
+  </p>
+  <p class="foot-fine">© <span id="yr">2026</span> Live The Day Holidays. Rates on enquiry.</p>
 </footer>
 
-<noscript><p class="nojs">This site draws its landscape with WebGL. Content is all here; enable JavaScript for the full view.</p></noscript>
-<script type="module" src="/assets/js/scene.js"></script>
-<script>
-  document.getElementById('yr').textContent = new Date().getFullYear();
-  const f = document.getElementById('enq');
-  f && f.addEventListener('submit', (e) => {
-    e.preventDefault();
-    const d = new FormData(f);
-    const body = `Name: ${d.get('name') || ''}
-Contact: ${d.get('reach') || ''}
-
-${d.get('detail') || ''}
-
-— sent from livetheday.co.in`;
-    window.location.href = 'mailto:director@livetheday.co.in?subject=' +
-      encodeURIComponent('Trip enquiry — ' + (d.get('name') || '')) +
-      '&body=' + encodeURIComponent(body);
-  });
-</script>
+<script src="assets/js/journal.js" defer></script>
 </body>
 </html>
