@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Live The Day Holidays — Flights, Hotels, Cabs &amp; Visa, Worldwide</title>
+<title>Live The Day Holidays — Travel Beyond Expectations | Flights, Hotels, Cabs &amp; Visa</title>
 <meta name="description" content="Live The Day Holidays, Kochi. Flights, hotels, cabs and visa for travel anywhere in the world. Kerala is our signature product: 19 destinations, six package styles, contracted hotels, planned by an agent that answers in seconds.">
 <link rel="icon" type="image/png" href="assets/logo.png">
 <link rel="apple-touch-icon" href="assets/logo.png">
@@ -157,80 +157,47 @@ section{padding:clamp(52px,7.5vw,100px) 0}
 .pkg-btn{border:1px solid var(--line);background:transparent;padding:.48rem .75rem;font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;cursor:pointer;transition:.2s;white-space:nowrap}
 .pkg-btn:hover{background:var(--deep);color:var(--cream);border-color:var(--deep)}
 
-/* ==================== HOME HERO — SPLIT PANEL BUILD ==================== */
-:root{--goldk:#e8b541;--goldk-dk:#d5a232;--goldk-ink:#1b2a23}
-
-.site-head{position:sticky;top:0;z-index:70;background:#fff;border-bottom:1px solid rgba(20,32,27,.09)}
-.sh-in{position:relative;display:flex;align-items:center;gap:clamp(12px,2.2vw,32px);height:96px;max-width:1480px;margin:0 auto;padding:0 clamp(16px,3.6vw,46px)}
-.sh-brand{display:flex;align-items:center;flex-shrink:0}
-.sh-brand img{height:54px;width:auto}
-.sh-div{width:1px;height:46px;background:rgba(20,32,27,.18);flex-shrink:0}
-.sh-tag{font-size:.62rem;letter-spacing:.34em;text-transform:uppercase;color:#3d4a43;flex-shrink:0;white-space:nowrap}
-.sh-links{display:flex;align-items:center;gap:clamp(14px,2.1vw,36px);margin-left:auto;font-size:.94rem;font-weight:400;font-family:var(--sans)}
-.sh-links a{position:relative;padding:.55rem 0;color:var(--goldk-ink);white-space:nowrap}
-.sh-links a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--goldk);transition:width .28s}
-.sh-links a:hover::after,.sh-links a.on::after{width:100%}
-.sh-cta{display:inline-flex;align-items:center;gap:.5rem;background:var(--goldk);color:var(--goldk-ink);font-family:var(--sans);font-weight:600;font-size:.9rem;padding:.74rem 1.5rem;border-radius:999px;white-space:nowrap;transition:.22s;box-shadow:0 8px 20px -10px rgba(232,181,65,.95);flex-shrink:0}
-.sh-cta:hover{background:var(--goldk-dk);transform:translateY(-1px)}
-.sh-cta svg{width:17px;height:17px;fill:currentColor;flex-shrink:0}
-.sh-burger{display:none;background:none;border:0;flex-direction:column;gap:5px;padding:8px;cursor:pointer}
-.sh-burger span{width:24px;height:2px;background:var(--goldk-ink);display:block}
-
-.split-hero{position:relative;display:flex;align-items:stretch;padding:0;min-height:clamp(620px,86vh,880px);background:var(--deep);overflow:hidden}
-.split-hero::after{content:"";position:absolute;top:-8%;left:50%;width:5px;height:116%;background:#fff;transform:translateX(-50%) skewX(-3.2deg);z-index:6;box-shadow:0 0 30px rgba(0,0,0,.22);pointer-events:none}
-.sh-panel{position:relative;flex:1 1 50%;align-self:stretch;min-height:100%;min-width:0;display:flex;align-items:center;justify-content:center;padding:clamp(122px,15vh,180px) clamp(20px,4vw,56px) clamp(46px,7vh,80px);overflow:hidden;isolation:isolate}
-.sh-bg{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;transform:scale(1.03);z-index:0}
-.sh-kerala .sh-bg{background-image:url("assets/hero-kerala.jpg");background-position:center 58%}
-.sh-world .sh-bg{background-image:url("assets/hero-world.jpg");background-position:center 42%}
-.sh-panel::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(180deg,rgba(8,20,16,.46) 0%,rgba(8,20,16,.16) 32%,rgba(8,20,16,.34) 62%,rgba(8,20,16,.70) 100%)}
-.sh-content{position:relative;z-index:2;text-align:center;color:#fff;max-width:540px;display:flex;flex-direction:column;align-items:center}
-.sh-explore{font-family:var(--sans);font-size:.72rem;letter-spacing:.5em;text-transform:uppercase;color:#fff;font-weight:400;text-indent:.5em}
-.sh-title{font-family:var(--serif);font-weight:400;font-style:italic;font-size:clamp(2.9rem,6.2vw,5.4rem);line-height:1;margin:.26em 0 0;color:#fff;letter-spacing:-.01em}
-.sh-flourish{width:clamp(120px,14vw,190px);height:22px;margin:.45rem 0 1rem;display:block}
-.sh-sub{font-family:var(--serif);font-style:italic;font-size:clamp(1.1rem,1.7vw,1.55rem);color:#fff;margin-bottom:1.05rem;font-weight:400;line-height:1.35}
-.sh-p{font-family:var(--sans);font-size:.92rem;line-height:1.72;color:rgba(255,255,255,.92);max-width:40ch;margin:0 auto 1.75rem;font-weight:300}
-.sh-btn{display:inline-flex;align-items:center;gap:.6rem;background:var(--goldk);color:var(--goldk-ink);font-family:var(--sans);font-weight:700;font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;padding:1.02rem 2.15rem;border-radius:999px;transition:.22s;box-shadow:0 12px 30px -12px rgba(0,0,0,.7)}
-.sh-btn:hover{background:var(--goldk-dk);transform:translateY(-2px)}
-.sh-btn svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
-
-.stats-bar{position:absolute;top:clamp(20px,3vh,34px);left:50%;transform:translateX(-50%);z-index:7;width:min(1180px,calc(100% - clamp(28px,5vw,72px)));display:flex;align-items:center;justify-content:space-between;gap:clamp(8px,1.6vw,26px);padding:clamp(14px,1.5vw,20px) clamp(18px,2.6vw,40px);border-radius:999px;background:rgba(38,34,29,.62);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);border:1px solid rgba(255,255,255,.14);box-shadow:0 22px 60px -30px rgba(0,0,0,.8)}
-.sb-cell{display:flex;align-items:center;gap:clamp(8px,1vw,15px);color:#fff;flex:1 1 0;min-width:0;font-family:var(--sans)}
-.sb-cell svg{width:clamp(23px,2.5vw,32px);height:clamp(23px,2.5vw,32px);fill:var(--goldk);flex-shrink:0}
-.sb-cell b{display:block;font-weight:600;font-size:clamp(.78rem,1.1vw,1.04rem);line-height:1.25;white-space:nowrap}
-.sb-cell span{display:block;font-weight:300;font-size:clamp(.6rem,.82vw,.82rem);color:rgba(255,255,255,.84);line-height:1.3;white-space:nowrap}
-.sb-sep{width:1px;height:44px;background:rgba(255,255,255,.22);flex-shrink:0}
-
-.chat-dock{position:fixed;right:20px;bottom:20px;z-index:90;display:flex;flex-direction:column;align-items:flex-end;gap:12px}
-.chat-fab{display:inline-flex;align-items:center;gap:.5rem;background:var(--deep);color:var(--cream);border:0;cursor:pointer;padding:.7rem 1.15rem;border-radius:999px;font-family:var(--sans);font-size:.76rem;letter-spacing:.08em;box-shadow:0 16px 40px -16px rgba(0,0,0,.65)}
-.chat-fab:hover{background:var(--teal)}
-.chat-panel{display:none;width:min(344px,calc(100vw - 40px));border-radius:14px;box-shadow:0 28px 70px -26px rgba(13,50,40,.6)}
-.chat-dock.open .chat-panel{display:block}
-.chat-panel .acard-body{min-height:190px;max-height:250px}
-.chat-panel .acard-top{border-radius:14px 14px 0 0}
-
-@media(max-width:1120px){
-  .sh-tag,.sh-div{display:none}
-  .sh-links{gap:16px;font-size:.86rem}
-  .sh-cta{font-size:.82rem;padding:.68rem 1.2rem}
+/* ===== SPLIT HERO (v5) ===== */
+.hero-split{position:relative;min-height:clamp(620px,86vh,900px);display:flex;align-items:center;overflow:hidden;background:var(--deep);padding-bottom:clamp(86px,9vw,104px)}
+.hs-img{position:absolute;inset:0;background-size:cover;background-repeat:no-repeat;background-position:center 58%;z-index:0}
+.hs-img.l{background-image:url('assets/hero-kerala.jpg');clip-path:polygon(0 0,56% 0,calc(56% - 110px) 100%,0 100%)}
+.hs-img.r{background-image:url('assets/hero-santorini.jpg');clip-path:polygon(56% 0,100% 0,100% 100%,calc(56% - 110px) 100%)}
+.hs-seam{position:absolute;inset:0;z-index:1;background:var(--paper);clip-path:polygon(calc(56% + 1px) 0,calc(56% + 6px) 0,calc(56% - 105px) 100%,calc(56% - 110px) 100%)}
+.hs-scrim{position:absolute;inset:0;z-index:2;background:linear-gradient(96deg,rgba(6,20,15,.9) 0%,rgba(6,20,15,.66) 34%,rgba(6,20,15,.26) 60%,rgba(6,20,15,.6) 100%)}
+.hs-in{position:relative;z-index:3;display:grid;grid-template-columns:1.08fr .92fr;gap:clamp(24px,4vw,56px);align-items:center;width:100%}
+.hs-copy{max-width:560px;color:#fff}
+.hs-copy .kicker{color:var(--gold-lt)}
+.hs-copy h1{color:#fff;margin:.75rem 0 1.05rem;font-size:clamp(2.15rem,4.5vw,3.7rem);line-height:1.02;text-shadow:0 2px 34px rgba(0,0,0,.4)}
+.hs-copy h1 em{font-style:italic;color:var(--gold-lt)}
+.hs-copy .lede{color:rgba(255,255,255,.88);font-size:1rem;max-width:52ch;margin-bottom:1.75rem}
+.hs-note{margin-top:1.05rem;font-size:.72rem;letter-spacing:.06em;color:rgba(255,255,255,.68)}
+.hs-note .ml-tag{color:var(--gold-lt)}
+.btn-gold{background:var(--gold);color:#fff;box-shadow:0 14px 30px -14px rgba(184,137,60,.95)}
+.btn-gold:hover{background:#a2762f;transform:translateY(-1px)}
+.btn-line{border-color:rgba(255,255,255,.55);color:#fff}
+.btn-line:hover{border-color:#fff;background:rgba(255,255,255,.12);color:#fff}
+.acard-hero{background:rgba(251,248,241,.97);backdrop-filter:blur(10px);box-shadow:0 28px 70px -28px rgba(0,0,0,.65)}
+.hsb{position:absolute;left:0;right:0;bottom:0;z-index:4;display:grid;grid-template-columns:repeat(4,1fr);background:rgba(255,255,255,.1);backdrop-filter:blur(16px);border-top:1px solid rgba(255,255,255,.26)}
+.hsb-item{padding:1.05rem clamp(14px,2vw,26px);border-right:1px solid rgba(255,255,255,.18);color:#fff}
+.hsb-item:last-child{border-right:0}
+.hsb-item b{display:block;font-family:var(--serif);font-size:1.5rem;font-weight:400;line-height:1.15}
+.hsb-item span{font-size:.58rem;letter-spacing:.2em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+.nav-cta{background:var(--gold);color:#fff;border-radius:100px;padding:.62rem 1.25rem}
+.nav-cta:hover{background:#a2762f}
+@media(max-width:1080px){
+  .hs-in{grid-template-columns:1fr;gap:1.6rem}
+  .hs-img.r,.hs-seam{display:none}
+  .hs-img.l{clip-path:none}
+  .hs-scrim{background:linear-gradient(100deg,rgba(6,20,15,.9),rgba(6,20,15,.55))}
+  .acard-hero{max-width:520px}
+  .hsb{grid-template-columns:repeat(2,1fr)}
+  .hsb-item:nth-child(2){border-right:0}
+  .hsb-item:nth-child(1),.hsb-item:nth-child(2){border-bottom:1px solid rgba(255,255,255,.18)}
 }
-@media(max-width:880px){
-  .sh-in{height:76px}
-  .sh-brand img{height:40px}
-  .sh-links{display:none;position:absolute;top:76px;left:0;right:0;background:#fff;flex-direction:column;align-items:flex-start;gap:0;padding:.4rem clamp(16px,3.6vw,46px) .9rem;border-bottom:1px solid rgba(20,32,27,.1);z-index:80;box-shadow:0 18px 30px -22px rgba(0,0,0,.4)}
-  .sh-links.open{display:flex}
-  .sh-links a{padding:.75rem 0;width:100%}
-  .sh-burger{display:flex;margin-left:auto}
-  .sh-cta{margin-left:0}
-  .split-hero{flex-direction:column;min-height:0}
-  .split-hero::after{display:none}
-  .sh-panel{padding:clamp(280px,58vw,360px) 20px 54px}
-  .stats-bar{position:absolute;top:14px;left:14px;right:14px;width:auto;transform:none;display:grid;grid-template-columns:1fr 1fr;gap:14px 8px;border-radius:20px;padding:16px 18px}
-  .sb-sep{display:none}
-  .sb-cell svg{width:22px;height:22px}
-  .sh-title{font-size:clamp(2.6rem,13vw,4rem)}
-  .sh-p{font-size:.88rem}
-  .chat-fab{padding:.6rem .9rem}
-  .chat-fab .cf-lbl{display:none}
+@media(max-width:640px){
+  .hero-split{min-height:auto;padding-top:clamp(36px,8vw,60px);padding-bottom:clamp(196px,52vw,220px)}
+  .hsb-item b{font-size:1.2rem}
+  .hsb-item span{font-size:.52rem;letter-spacing:.14em}
 }
 
 </style>
@@ -352,106 +319,81 @@ footer .ml{color:var(--gold-light,rgba(220,193,145,.35));font-size:.78rem;margin
   .acard-body{min-height:220px;max-height:260px}
 }
 </style>
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span>Flights <span class="dot">·</span> Hotels <span class="dot">·</span> Cabs <span class="dot">·</span> Visa</span>
+    <span>Worldwide booking <span class="dot">·</span> Kerala our signature</span>
+    <span><b>19</b> Kerala destinations</span>
+    <span>Six package styles</span>
+    <span>Raviz <span class="dot">·</span> TAJ <span class="dot">·</span> CGH Earth <span class="dot">·</span> KTDC <span class="dot">·</span> Club Mahindra</span>
+    <span>Ground handling owned, not outsourced</span>
+    <span>Quote in <b>under 2 minutes</b></span>
+    <span>Departures from 15 Indian cities</span>
+  </div>
+</div>
 
-<header class="site-head">
-  <div class="sh-in">
-    <a class="sh-brand" href="#top" aria-label="Live The Day Holidays">
-      <img src="assets/logo-forest.png" alt="Live The Day Holidays Pvt Ltd">
+<header class="nav">
+  <div class="nav-in">
+    <a class="brand" href="#top" aria-label="Live The Day Holidays">
+      <img class="logo" src="assets/logo-forest.png" alt="Live The Day Holidays Pvt Ltd">
     </a>
-    <span class="sh-div"></span>
-    <span class="sh-tag">Travel Beyond Expectations</span>
-    <nav class="sh-links" id="shLinks">
-      <a href="#top" class="on">Home</a>
+    <nav class="nav-links">
       <a href="#services">Services</a>
       <a href="#destinations">Kerala</a>
       <a href="#packages">Packages</a>
-      <a href="#enquire">Contact Us</a>
+      <a href="#engine">The Engine</a>
+      <a href="#hotels">Hotels</a>
+      <a href="#partners">For Operators</a>
     </nav>
-    <a class="sh-cta" href="#enquire">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14c-.2.6-1.2 1.1-1.7 1.2-.5 0-1 .1-1.6-.1a12 12 0 0 1-4.1-2.2 13 13 0 0 1-2.6-3.4c-.3-.6-.4-1.2-.2-1.7.1-.4.5-.9.8-1.1.2-.2.5-.2.7-.2h.5c.2 0 .4 0 .5.4l.8 1.9c.1.2 0 .4-.1.6l-.4.5c-.1.2-.3.3-.1.6a9 9 0 0 0 3.6 3c.3.1.5.1.7-.1l.7-.8c.2-.2.3-.2.6-.1l1.8.9c.3.1.4.2.4.4a2 2 0 0 1-.1 1z"/></svg>Enquire Now</a>
-    <button class="sh-burger" onclick="document.getElementById('shLinks').classList.toggle('open')" aria-label="Menu"><span></span><span></span><span></span></button>
+    <button class="nav-cta" onclick="document.getElementById('builder').scrollIntoView()">
+      <span class="pulse"></span> Plan with Tara
+    </button>
+    <button class="burger" onclick="document.querySelector('.nav-links').style.display='flex'" aria-label="Menu"><span></span><span></span><span></span></button>
   </div>
 </header>
 
 <main id="top">
 
 <!-- HERO -->
-<section class="split-hero">
+<section class="hero-split" aria-label="Live The Day Holidays">
+  <div class="hs-img l" role="img" aria-label="Sunrise over the Kerala backwaters, a houseboat on still water"></div>
+  <div class="hs-img r" role="img" aria-label="Golden hour over Oia, Santorini, blue domes above the caldera"></div>
+  <div class="hs-seam" aria-hidden="true"></div>
+  <div class="hs-scrim" aria-hidden="true"></div>
 
-  <div class="stats-bar" aria-label="Live The Day at a glance">
-    <div class="sb-cell">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h2v2h6V2h2v2h3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h3V2zm13 8H4v10h16V10zM6 12h4v4H6v-4z"/></svg>
-      <div><b>11 Years</b><span>Experience</span></div>
+  <div class="wrap hs-in">
+    <div class="hs-copy">
+      <span class="kicker">Travel beyond expectations</span>
+      <h1 class="display">The world, booked.<br>Kerala, <em>mastered</em>.</h1>
+      <p class="lede">Flights, hotels, cabs and visa for travel anywhere on the map — plus Kerala, the one product we know deepest: 19 destinations, six package styles, contracted hotels and our own ground handling.</p>
+      <div class="hero-actions">
+        <button class="btn btn-gold" onclick="document.getElementById('builder').scrollIntoView()">Build my trip →</button>
+        <a class="btn btn-line" href="#packages">See packages</a>
+      </div>
+      <p class="hs-note"><span class="ml-tag">ദിവസം ജീവിക്കൂ</span> — live the day. Quotes are indicative until the desk confirms.</p>
     </div>
-    <span class="sb-sep"></span>
-    <div class="sb-cell">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a4 4 0 1 0 0-8 4 4 0 0 0 0 8zm0 2c-3.9 0-7 2.2-7 5v2h14v-2c0-2.8-3.1-5-7-5zm8.5-2a3.5 3.5 0 1 0-1.9-6.4A5.9 5.9 0 0 1 15 9c0 .6-.1 1.2-.2 1.7.5.2 1.1.3 1.7.3zm.7 2c-1.1 0-2.1.2-3 .6 1.7 1.3 2.8 3.1 2.8 5.4v2H23v-2c0-3.3-2.5-6-3.8-6z"/></svg>
-      <div><b>50,000+</b><span>Travellers</span></div>
-    </div>
-    <span class="sb-sep"></span>
-    <div class="sb-cell">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a8 8 0 0 1 8 8v6a4 4 0 0 1-4 4h-3v-2h3a2 2 0 0 0 2-2v-1h-2a1 1 0 0 1-1-1v-3a1 1 0 0 1 1-1h2a6 6 0 1 0-12 0h2a1 1 0 0 1 1 1v3a1 1 0 0 1-1 1H6v1a2 2 0 0 0 2 2h3v2H8a4 4 0 0 1-4-4v-6a8 8 0 0 1 8-8z"/></svg>
-      <div><b>24/7</b><span>Support</span></div>
-    </div>
-    <span class="sb-sep"></span>
-    <div class="sb-cell">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21.4 11.6l-9-9A2 2 0 0 0 11 2H4a2 2 0 0 0-2 2v7c0 .5.2 1 .6 1.4l9 9a2 2 0 0 0 2.8 0l7-7a2 2 0 0 0 0-2.8zM6.5 8A1.5 1.5 0 1 1 8 6.5 1.5 1.5 0 0 1 6.5 8z"/></svg>
-      <div><b>Best</b><span>Assured Rates</span></div>
-    </div>
+
+    <aside class="acard acard-hero" aria-label="Live travel agent">
+      <div class="acard-top">
+        <span class="pulse"></span>
+        <span class="who">Tara</span>
+        <span class="st">online · replies in ~9s</span>
+      </div>
+      <div class="acard-body" id="chatBody"></div>
+      <form class="acard-foot" onsubmit="return heroSend(event)">
+        <input id="chatInput" placeholder="Ask: flights to Dubai, or a Kerala honeymoon…" autocomplete="off" aria-label="Message Tara">
+        <button type="submit" aria-label="Send">→</button>
+      </form>
+    </aside>
   </div>
 
-  <div class="sh-panel sh-kerala">
-    <div class="sh-bg" role="img" aria-label="Houseboat on the Alappuzha backwaters, Kerala"></div>
-    <div class="sh-content">
-      <span class="sh-explore">Explore</span>
-      <h1 class="sh-title">Kerala</h1>
-      <svg class="sh-flourish" viewBox="0 0 240 22" fill="none" aria-hidden="true"><path d="M2 15C41 5 83 4 120 10c37 6 78 7 118-3" stroke="#e8b541" stroke-width="2.4" stroke-linecap="round"/></svg>
-      <p class="sh-sub">Discover God's Own Country</p>
-      <p class="sh-p">Experience the beauty of Kerala with thoughtfully curated holidays. From misty mountains and peaceful backwaters to pristine beaches and luxury resorts.</p>
-      <a class="sh-btn" href="#destinations">Explore Kerala <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
+  <div class="hsb">
+    <div class="hsb-item"><b>11</b><span>Years on the road</span></div>
+    <div class="hsb-item"><b>50,000+</b><span>Travellers booked</span></div>
+    <div class="hsb-item"><b>24/7</b><span>A real desk, all hours</span></div>
+    <div class="hsb-item"><b>Best assured</b><span>Rates, in writing</span></div>
   </div>
-
-  <div class="sh-panel sh-world">
-    <div class="sh-bg" role="img" aria-label="Sunset over the blue domes of Oia, Santorini"></div>
-    <div class="sh-content">
-      <span class="sh-explore">Explore</span>
-      <h2 class="sh-title">The World</h2>
-      <svg class="sh-flourish" viewBox="0 0 240 22" fill="none" aria-hidden="true"><path d="M2 15C41 5 83 4 120 10c37 6 78 7 118-3" stroke="#e8b541" stroke-width="2.4" stroke-linecap="round"/></svg>
-      <p class="sh-sub">The World Is Yours to Explore</p>
-      <p class="sh-p">Discover extraordinary destinations across the globe. From international escapes and family holidays to group tours and luxury experiences.</p>
-      <a class="sh-btn" href="#packages">Explore World <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-  </div>
-
 </section>
-
-<div class="strip">
-  <div class="strip-in">
-    <div class="stat"><b id="s-enq">128</b><span class="livedot"><span class="pulse"></span>Enquiries this month</span></div>
-    <div class="stat"><b id="s-reply">9s</b><span>Median first reply</span></div>
-    <div class="stat"><b id="s-trips">42</b><span>Trips in build right now</span></div>
-    <div class="stat"><b>4.9<span style="font-size:1rem">/5</span></b><span>Post-trip rating, 12 months</span></div>
-  </div>
-</div>
-
-<div class="chat-dock" id="chatDock">
-  <aside class="acard chat-panel" aria-label="Live travel agent">
-    <div class="acard-top">
-      <span class="pulse"></span>
-      <span class="who">Tara</span>
-      <span class="st">online · replies in ~9s</span>
-    </div>
-    <div class="acard-body" id="chatBody"></div>
-    <form class="acard-foot" onsubmit="return heroSend(event)">
-      <input id="chatInput" placeholder="Ask: flights to Dubai, or a Kerala honeymoon…" autocomplete="off" aria-label="Message Tara">
-      <button type="submit" aria-label="Send">→</button>
-    </form>
-  </aside>
-  <button class="chat-fab" onclick="document.getElementById('chatDock').classList.toggle('open')" aria-label="Chat with Tara">
-    <span class="pulse"></span><span class="cf-lbl">Ask Tara</span>
-  </button>
-</div>
 
 <!-- 01 SERVICES -->
 <section id="services">
@@ -959,7 +901,7 @@ function buildTrip(){
     <p class="caveat">Indicative. Built on contracted rates for ${month}; peak surcharge, flights and personal expenses excluded. The desk confirms the figure in writing against live availability.</p>`;
   document.getElementById('outStamp').textContent='built just now';
   window.__brief={nights,pax,tier,month,picks,perPerson,total};
-  pulseStat('s-trips');
+  if(document.getElementById('s-trips')) pulseStat('s-trips');
 }
 
 function sendToDesk(){
@@ -1092,10 +1034,11 @@ window.addEventListener('load',()=>{
 /* live stat drift */
 function greetStat(){
   const e=document.getElementById('s-enq');
+  if(!e) return;
   let n=+e.textContent;
   setInterval(()=>{ if(Math.random()>.72){n++;e.textContent=n;pulseStat('s-enq');} },9000);
   const r=document.getElementById('s-reply');
-  setInterval(()=>{ r.textContent=(7+Math.floor(Math.random()*5))+'s'; },11000);
+  if(r) setInterval(()=>{ r.textContent=(7+Math.floor(Math.random()*5))+'s'; },11000);
 }
 </script>
 </body>
